@@ -79,7 +79,7 @@ These were proposed extensions, not features implemented in the recovered code.
 
 The original presentation credits:
 
-- **Adam Babayev:** Project Designer/Engineer and Visual Creator
+- **Adam Babayev:** Designer/Engineer and Programmer
 - **Yacov Goldblatt:** Programmer
 
 ## Project presentation
